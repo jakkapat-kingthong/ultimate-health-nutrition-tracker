@@ -1,4 +1,4 @@
-![Dash board](https://github.com/user-attachments/assets/0312127e-eccd-4ba6-8631-712ab8fed417)
+<img width="1664" height="1233" alt="image" src="https://github.com/user-attachments/assets/aa556655-6ee8-499c-b450-a95e5edb9540" />
 
 
 # Ultimate Health & Nutrition Tracker
